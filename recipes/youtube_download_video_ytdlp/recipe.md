@@ -55,6 +55,9 @@ outputs:
   metadata_file:
     type: string
     description: "视频元数据 JSON 文件路径"
+uses_commands:
+  - yt-dlp
+  - ffmpeg
 warnings:
   - type: software_install
     command: "brew install"

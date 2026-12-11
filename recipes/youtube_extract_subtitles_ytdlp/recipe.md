@@ -48,6 +48,8 @@ outputs:
   available_langs:
     type: array
     description: "该视频可用的字幕语言列表"
+uses_commands:
+  - yt-dlp
 ---
 
 # youtube_extract_subtitles_ytdlp
